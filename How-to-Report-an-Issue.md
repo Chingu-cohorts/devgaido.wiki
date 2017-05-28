@@ -57,3 +57,6 @@ scope:medium          ..Moderate
 scope:large           ..Considerable effort required
 ```
 Issue Type and Priority labels are to be assigned by whoever creates the issue. Status and Scope labels are maintained by the Development Team.
+
+# Examples
+The best source of examples for how issues are to be defined an labeled is the [devGaido Issue Log](https://github.com/Chingu-cohorts/devgaido/issues).
