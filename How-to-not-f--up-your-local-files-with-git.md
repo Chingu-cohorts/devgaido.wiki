@@ -23,7 +23,7 @@ _So where should I code if I can't do anything!_ Hold your guns cowboy, let's ge
 
 `git clone git@github.com:Chingu-cohorts/devgaido.git` <- this is the beginning, you do it once and never again.
 
-from there we will work on branches. By default you will be on the master branch. *GET OUT OF THERE.*
+From there we will work on branches. By default you will be on the master branch. *GET OUT OF THERE.*
 
 `git checkout development` this is better isn't it? This is the branch you should always refer to, she's the love of your life and you will treat her with the respect she deserves.
 
