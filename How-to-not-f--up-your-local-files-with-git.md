@@ -7,6 +7,7 @@ Using Git should not take half your coding time so let's get down some basic rul
 ## Tools
 
 [Git client](https://git-scm.com/downloads) this is all the Git we need, just the default client.
+
 [Visual Studio Code](https://code.visualstudio.com/?wt.mc_id=vscom_downloads) or any other editor with Git integration, it will make your life so much easier.
 
 ## Basics
