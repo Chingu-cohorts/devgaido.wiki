@@ -49,11 +49,21 @@ There are 4 basic types of branches: `bug`, `feature`, `refactor` and `style`, a
 
 _F-! I forgot to create a new branch before starting to mess around and I'm still in development!_
 
-Don't worry Tim, we can solve this. After your `git add .` and `git commit -m "A meaningful commit message"`.
+Don't worry Tim, we can solve this. There are 2 ways we can use to recover from this disaster:
 
-You can run `git push origin development:fix/your-smart-fix` to save your code into the newly materialized `fix/your-smart-fix` branch of your Github project.
+First if you have not committed anything: 
 
-Now delete development and get it back again pure as it should be.
+`git stash` <-- saves all your changes (NOT COMMITTED) _somewhere_ and removes them from your branch.
+
+Now your `development` branch is clean so just run `git checkout -b feature/rubber-duck-cta`
+
+And now `git stash pop` to paste here all your changes. Remember the stash is like copy pasting, tremendously useful yet at the same time _definitive_ if you `git stash` once more you can say goodbye to your first stash. Rip.
+
+Second way, If you have already committed your changes:
+
+You can run `git push origin development:fix/your-smart-fix` to save your code into the newly materialized `fix/your-smart-fix` branch of your Github project (assuming you were working on the `development` branch).
+
+Now delete `development` and get it back again pure as it should be.
 
 `git checkout master` <-- switch to a safe branch
 
