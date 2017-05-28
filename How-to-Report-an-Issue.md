@@ -43,4 +43,12 @@ type:feature request
 type:question
 type:refactor
 type:ui/ux 
+                      Priority
+priority:urgent       ..Significant impact to user requiring ASAP resolution
+                      Status
+status:on hold
+                      Scope of Development Effort
+scope:small           ..Small or trivial
+scope:medium          ..Moderate 
+scope:large           ..Considerable effort required
 ```
