@@ -1,0 +1,93 @@
+# How to not f- up you local files with Git
+
+## Scope of this article
+
+Using Git should not take half your coding time so let's get down some basic rules of Git and Github etiquette so you can spend your time coding instead of cloning the repo another time.
+
+## Tools
+
+[Git client](https://git-scm.com/downloads) this is all the Git we need, just the default client.
+[Visual Studio Code](https://code.visualstudio.com/?wt.mc_id=vscom_downloads) or any other editor with Git integration, it will make your life so much easier.
+
+## Basics
+
+First of all let's start with the basics of Github etiquette (we can adapt and build on these, they are not set in stone but a good starting point).
+
+`master branch` you will never touch it, this is production and should be updated _rarely_ when everything is tested and works.
+
+`development branch` this is our development branch, you *do not* code here, you send pull requests here to be checked and merged, if you pair a lot and the dev team is ok with it you can skip the checked part and merge the pull request yourself but still, don't push you code here.
+
+_So where should I code if I can't do anything!_ Hold your guns cowboy, let's get into that in the next paragraph.
+
+### What you should do when you want to work on something
+
+`git clone git@github.com:Chingu-cohorts/devgaido.git` <- this is the beginning, you do it once and never again.
+
+from there we will work on branches. By default you will be on the master branch. *GET OUT OF THERE.*
+
+`git checkout development` this is better isn't it? This is the branch you should always refer to, she's the love of your life and you will treat her with the respect she deserves.
+
+_How?_
+
+`git checkout -b myNewBranch` this will create a new local branch called `myNewBranch` and open it for you. Running `git branch` you will see that you are actually inside this new branch. This is only on your machine, say hi to your new working branch.
+
+### Naming branches
+
+myNewBranch is not a clear name for your fellow devs, and it doesn't solve our problems, we need a naming convention:
+
+`bug/fixed-all-caps` <-- this tells us the branch fixes a bug, and the name of the bug.
+
+`feature/giant-duck-modal` <-- this tells us that a new feature was introduced and the name of the feature.
+
+`refactor/add-prop-types` <-- this is an update that preserve the functionality but improves the code.
+
+`style/everything-is-black` <-- this changes the style.
+
+There are 4 basic types of branches: `bug`, `feature`, `refactor` and `style`, after the type comes the name, it should specify on top of the branch type.
+
+`git checkout -b style/pink-buttons` this tells everything you are going to code for you and your friends, they will thank you for this.
+
+_F-! I forgot to create a new branch before starting to mess around and I'm still in development!_
+
+Don't worry Tim, we can solve this. After your `git add .` and `git commit -m "A meaningful commit message"`.
+
+You can run `git push origin development:fix/your-smart-fix` to save your code into the newly materialized `fix/your-smart-fix` branch of your Github project.
+
+Now delete development and get it back again pure as it should be.
+
+`git checkout master` <-- switch to a safe branch
+
+`git branch -D development` <-- delete your mistakes
+
+`git fetch` <-- grab the branches from Github (don't worry you won't see them with `git branch`)
+
+`git checkout development` it's clean again!
+
+`git checkout fix/your-smart-fix` and this is the code you were working on!
+
+## Using Visual Studio to look smart~ish
+
+Visual Studio is more than an editor, it's like a banana for a monkey, you should not live without it. Let's see what it can do for us.
+
+Are you bored of using `git add .`, you want to commit only 3 files cause all the rest is a mess and you know you'll get punched if you try to poison the Github repository with that filth? Here comes VSCode!
+
+I went into a coding rage and modified too many files without committing even once, but I don't want my fellow devs to suffer with me, I just want to split my code into multiple commits so it will be easier to read.
+[Look at this mess.](https://raw.githubusercontent.com/Kornil/How-to-use-git/master/changes-mess.png)
+
+First of all, what are those letters on the right?
+
+(M) <-- the file was modified after the last commit.
+
+(D) <-- the file was deleted after the last commit.
+
+(U) <-- this is a brand new file.
+
+Does this help? A bit, but still, let's get to work! Hovering on the file I want to add shows 2 more icons, let's see what they do: [our icons](https://drive.google.com/open?id=0B_5Z8mZcClbtVHJnbS12TjAxNUk).
+
+First one is an arrow, this one reverts all your changes to the last commit(my favourite button!).
+
+Second one is a plus symbol, this one is what we were looking for, clicking it is like running `git add .gitignore` it adds our files for the next commit, we can use this handy function to add only the files we want for this commit and keep the rest there.
+
+[after clicking on the plus icon we see this.](https://drive.google.com/open?id=0B_5Z8mZcClbtbjExZ2VlQ0t5ZkU)
+
+Now there are 2 distinct rows, the usual one called "changes" and a new one for the file we added called "staged changes". Staged means file that will be committed with the next `git commit` but as you can see we have a new icon, a minus sign! This can be really handy too as it "unstage" our changes putting the file back to "changes" where we can decide if we're just playing stage/unstage or if we want to restore the previous saved version of the file.
