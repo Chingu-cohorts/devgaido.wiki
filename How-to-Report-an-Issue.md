@@ -29,3 +29,12 @@ To help ensure that this information is properly captured we ask our users and d
 **_Resolution:_** 
 ```
 # The Importance of Labels
+Having the complete and accurate information that describes an issue is important, but so is classification of the issue. Classifying or grouping issues into categories helps the Development team to triage issues so they are worked on in the proper order. 
+
+The devGaido Project uses GitHub Issue Labels for classification. These labels and their definitions are shown below.
+```
+ Category  Label       Description 
+---------  ---------   ------------
+Type                   Issue type
+           type:bug  ..A defect in the app that results in a deviation from expected results 
+```
