@@ -1,4 +1,4 @@
-#Introduction
+# Introduction
 The devGaido Project team uses GitHub not only for source code management, but also for issue reporting. The purpose of the following guidelines is to provide guidance on how to report an issue. You might be asking yourself "How hard can this be?". You might be surprised to find out how often bad issue reports are actually created. Here are some examples:
 
 - "The profile screen doesn't work right. Please correct this asap."
@@ -9,7 +9,7 @@ The problem with the first two examples are they don't describe what the error a
 
 The last issue report is the best of the three since it defines which screen the user experienced the issue on, what she was trying to do, and what the expected outcome was. Unfortunately the first sentence is totally useless information that's inappropriate for an issue report and sends a signal to whoever works on this issue that the user is going to be difficult to work with. The lesson here is that issue reports should be factual and not emotional. 
 
-#Issue Reporting Template
+# Issue Reporting Template
 
 ```
 **_Issue:_** 
@@ -20,4 +20,4 @@ The last issue report is the best of the three since it defines which screen the
 
 **_Resolution:_** 
 ```
-#The Importance of Labels
+# The Importance of Labels
