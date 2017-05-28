@@ -91,3 +91,23 @@ Second one is a plus symbol, this one is what we were looking for, clicking it i
 [after clicking on the plus icon we see this.](https://drive.google.com/open?id=0B_5Z8mZcClbtbjExZ2VlQ0t5ZkU)
 
 Now there are 2 distinct rows, the usual one called "changes" and a new one for the file we added called "staged changes". Staged means file that will be committed with the next `git commit` but as you can see we have a new icon, a minus sign! This can be really handy too as it "unstage" our changes putting the file back to "changes" where we can decide if we're just playing stage/unstage or if we want to restore the previous saved version of the file.
+
+## How a normal human being should write commit messages
+
+Fist of all, we're not animals, capitalize that fist word, John.
+
+Your commit messages should be imperative, look how smart the are at [facebook](https://github.com/facebook/react/commits/master) everything is imperative and capitalized.
+
+Your commit messages should be short but efficient.
+
+`removed algolia in favour of our own api + ajax call, faster, ligher and easier to read` this is a bullshit commit and you know it, it uses a ton of words to say the same thing(as I usually do myself).
+
+`Remove Algolia, add custom GET request` same thing, if it's not clear enough Github has an handy button to inspect the changes in every commit, use that.
+
+This takes us to the last point, since you will read commits from other people and they will read yours, make their job easier: shorter and more frequent commits, split your changes into multiple ones:
+
+* style changes in one commit
+* new logic in another commit
+* build bundle in another one
+
+This will boast your contribution history and your fellow devs will even thank you.
