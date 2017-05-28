@@ -10,9 +10,17 @@ The problem with the first two examples are they don't describe what the error a
 The last issue report is the best of the three since it defines which screen the user experienced the issue on, what she was trying to do, and what the expected outcome was. Unfortunately the first sentence is totally useless information that's inappropriate for an issue report and sends a signal to whoever works on this issue that the user is going to be difficult to work with. The lesson here is that issue reports should be factual and not emotional. 
 
 # Issue Reporting Template
+The result of having the complete, accurate, and appropriate information is that the Developer will be able to resolve the issue faster and more correctly. The key information that should be entered into the issue are:
 
+- Description of what occurred and what the desired outcome should have been.
+- Summary of the symptoms including screenshots and logs, if available.
+- List of steps the Developer can follow to recreate the problem. This should include not only navigation steps, but also data values that are to be entered. 
+
+The information above should be entered by the individual that report's the issue. When the issue is resolved the Developer is responsible for describing how the issue was resolved along with any supplemental information that may be useful to other Developers if the issue should reoccur in the future.
+
+To help ensure that this information is properly captured we ask our users and developers to use the following template when creating issues for devGaido. Simply copy and paste this into new issues and then enter information about your issue in the appropriate section.
 ```
-**_Issue:_** 
+**_Issue Description & Expected Outcome:_** 
 
 **_Symptoms:_**
 
