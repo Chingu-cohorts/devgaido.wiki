@@ -33,8 +33,14 @@ Having the complete and accurate information that describes an issue is importan
 
 The devGaido Project uses GitHub Issue Labels for classification. These labels and their definitions are shown below.
 ```
- Category  Label       Description 
----------  ---------   ------------
-Type                   Issue type
-           type:bug  ..A defect in the app that results in a deviation from expected results 
+Category  Label                 Description 
+--------  --------------------  ---------------------------------------------------------
+Type                            Issue type
+          type:bug              ..A defect resulting in a deviation from expected results
+          type:documentation
+          type:enhancement
+          type:feature request
+          type:question
+          type:refactor
+          type:ui/ux 
 ```
