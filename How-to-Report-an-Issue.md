@@ -37,18 +37,23 @@ Label                 Description
 --------------------  ---------------------------------------------------------
                       Issue type
 type:bug              ..A defect resulting in a deviation from expected results
-type:documentation
-type:enhancement
-type:feature request
-type:question
-type:refactor
-type:ui/ux 
+type:documentation    ..A defect in documentation or need for additional clarity
+type:enhancement      ..Request for an minor enhancement
+type:feature request  ..Request for a major new feature
+type:question         ..A question to the Development Team
+type:refactor         ..Request by Developer to modify how the code currently
+                        accomplishes a given function.
+type:ui/ux            ..A defect in the user interface or user experience. 
+                        These are typically style and navigation issues.
                       Priority
-priority:urgent       ..Significant impact to user requiring ASAP resolution
+priority:urgent       ..Significant impact to user requiring ASAP resolution.
+                        Users are encouraged to describe the impact in the
+                        issue description.
                       Status
-status:on hold
+status:on hold        ..Deferred, unable to resolve at this time.
                       Scope of Development Effort
 scope:small           ..Small or trivial
 scope:medium          ..Moderate 
 scope:large           ..Considerable effort required
 ```
+Issue Type and Priority labels are to be assigned by whoever creates the issue. Status and Scope labels are maintained by the Development Team.
