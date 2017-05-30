@@ -83,7 +83,7 @@ Visual Studio is more than an editor, it's like a banana for a monkey, you shoul
 Are you bored of using `git add .`, you want to commit only 3 files cause all the rest is a mess and you know you'll get punched if you try to poison the Github repository with that filth? Here comes VSCode!
 
 I went into a coding rage and modified too many files without committing even once, but I don't want my fellow devs to suffer with me, I just want to split my code into multiple commits so it will be easier to read.
-[Look at this mess.](https://raw.githubusercontent.com/Kornil/How-to-use-git/master/changes-mess.png)
+[Look at this mess.](https://drive.google.com/open?id=0B_5Z8mZcClbtcDV5dEZmb2pWWFU)
 
 First of all, what are those letters on the right?
 
