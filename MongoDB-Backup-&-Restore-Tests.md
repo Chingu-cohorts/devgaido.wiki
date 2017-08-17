@@ -33,3 +33,22 @@ Validate that the hot backup can be taken while the applications is active and t
 4. Run `mongorestore --drop ../dgbackups` to restore the database
 5. Validate that the application is still running
 6. Using Mongo Compass capture a new image of the data in the database and compare it to the one taken prior to the backup
+
+### Test Results
+
+1. Verify that the devGaido backend is up and running
+
+
+2. Using Mongo Compass capture an image of the data in the database
+
+
+3. Run `mongobackup ../dgbackups` to create a backup
+
+
+4. Run `mongorestore --drop ../dgbackups` to restore the database
+
+
+5. Validate that the application is still running
+
+
+6. Using Mongo Compass capture a new image of the data in the database and compare it to the one taken prior to the backup
