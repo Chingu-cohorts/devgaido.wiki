@@ -36,6 +36,8 @@ Validate that the hot backup can be taken while the applications is active and t
 
 ### Test Results
 
+This test was successful as demonstrated by the following results.
+
 1. Verify that the devGaido backend is up and running
 ```
 ...
@@ -52,9 +54,7 @@ webpack: Compiled successfully.
 ```
 2. Using Mongo Compass capture an image of the data in the database
 ```
-_id
-:
-"github|1287072"
+_id:"github|1287072"
 data:Array
    0:Object
       type:"ADD_BOOKMARK"
@@ -92,5 +92,25 @@ data:Array
 ```
 5. Validate that the application is still running
 
+From a browser session validated that the app continues to function and displays the dashboard contains the expected state for the user - started, bookmarked, and completed paths and lessons.
 
 6. Using Mongo Compass capture a new image of the data in the database and compare it to the one taken prior to the backup
+```
+_id:"github|1287072"
+data:Array
+   0:Object
+      type:"ADD_BOOKMARK"
+      itemId:"srcctrl"
+      itemCategory:"paths"
+      version:"1.0.0"
+   1:Object
+      type:"SET_CURRENT_PATH"
+      pathId:"srcctrl"
+   2:Object
+      type:"SET_LAST_TOUCHED_LESSON"
+      lessonId:"trygit"
+   3:Object
+      type:"COMPLETE_LESSON"
+      lessonId:"trygit"
+      version:"1.0.0"
+```
