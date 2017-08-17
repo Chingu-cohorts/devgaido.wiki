@@ -17,7 +17,7 @@ The goal of many applications is to minimize both of these to limit the amount o
 
 # Hot Backup Strategy
 
-Due to the low user volume of devGaido and its small database size the standard MongoDB `mongobackup` and `mongorestore` will be used for backup and restoration operations. MongoDB provides other more robust options that can be used as devGaido scales up. However, until they are needed this simpler, more straight forward method will be used.
+Due to the low user volume of devGaido and its small database size the standard MongoDB `mongodump` and `mongorestore` will be used for backup and restoration operations. MongoDB provides other more robust options that can be used as devGaido scales up. However, until they are needed this simpler, more straight forward method will be used.
 
 # Test Strategy
 
@@ -29,7 +29,7 @@ Validate that the hot backup can be taken while the applications is active and t
 
 1. Verify that the devGaido backend is up and running
 2. Using Mongo Compass capture an image of the data in the database
-3. Run `mongobackup ../dgbackups` to create a backup
+3. Run `mongodump -o ../dgbackups` to create a backup
 4. Run `mongorestore --drop ../dgbackups` to restore the database
 5. Validate that the application is still running
 6. Using Mongo Compass capture a new image of the data in the database and compare it to the one taken prior to the backup
@@ -51,11 +51,35 @@ webpack: Compiled successfully.
 [session-file-store] Deleting expired sessions
 ```
 2. Using Mongo Compass capture an image of the data in the database
-
-
-3. Run `mongobackup ../dgbackups` to create a backup
-
-
+```
+_id
+:
+"github|1287072"
+data:Array
+   0:Object
+      type:"ADD_BOOKMARK"
+      itemId:"srcctrl"
+      itemCategory:"paths"
+      version:"1.0.0"
+   1:Object
+      type:"SET_CURRENT_PATH"
+      pathId:"srcctrl"
+   2:Object
+      type:"SET_LAST_TOUCHED_LESSON"
+      lessonId:"trygit"
+   3:Object
+      type:"COMPLETE_LESSON"
+      lessonId:"trygit"
+      version:"1.0.0"
+```
+3. Run `mongodump -o ../dgbackups` to create a backup
+```
+[jim@jim-manjaro devgaido]$ mongodump -o ../dgbackups
+2017-08-16T19:21:34.621-0500    writing admin.system.version to
+2017-08-16T19:21:34.622-0500    done dumping admin.system.version (1 document)
+2017-08-16T19:21:34.622-0500    writing devgaido.users to
+2017-08-16T19:21:34.625-0500    done dumping devgaido.users (1 document)
+```
 4. Run `mongorestore --drop ../dgbackups` to restore the database
 
 
