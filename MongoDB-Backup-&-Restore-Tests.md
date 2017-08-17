@@ -37,8 +37,19 @@ Validate that the hot backup can be taken while the applications is active and t
 ### Test Results
 
 1. Verify that the devGaido backend is up and running
-
-
+```
+...
+[./node_modules/webpack/hot/log-apply-result.js] (webpack)/hot/log-apply-result.js 1.31 kB {0} [built]
+   [0] multi (webpack)-dev-server/client?http://localhost:8081 webpack/hot/dev-server webpack-dev-server/client?http://localhost:8081 react-hot-loader/patch ./src/client/index.jsx 76 bytes {1} [built]
+[./node_modules/webpack/hot/log.js] (webpack)/hot/log.js 1.04 kB {0} [built]
+[./src/client/App.jsx] ./src/client/App.jsx 3.17 kB {1} [built]
+[./src/client/index.jsx] ./src/client/index.jsx 1.23 kB {1} [built]
+[./src/client/pages/shared/GAListener.jsx] ./src/client/pages/shared/GAListener.jsx 3.29 kB {1} [built]
+[./src/client/store.js] ./src/client/store.js 1.83 kB {1} [built]
+    + 800 hidden modules
+webpack: Compiled successfully.
+[session-file-store] Deleting expired sessions
+```
 2. Using Mongo Compass capture an image of the data in the database
 
 
