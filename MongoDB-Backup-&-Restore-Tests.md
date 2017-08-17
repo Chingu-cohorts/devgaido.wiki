@@ -81,8 +81,15 @@ data:Array
 2017-08-16T19:21:34.625-0500    done dumping devgaido.users (1 document)
 ```
 4. Run `mongorestore --drop ../dgbackups` to restore the database
-
-
+```
+[jim@jim-manjaro devgaido]$ mongorestore --drop ../dgbackups
+2017-08-16T19:22:44.639-0500    preparing collections to restore from
+2017-08-16T19:22:44.640-0500    reading metadata for devgaido.users from ../dgbackups/devgaido/users.metadata.json
+2017-08-16T19:22:44.957-0500    restoring devgaido.users from ../dgbackups/devgaido/users.bson
+2017-08-16T19:22:44.959-0500    no indexes to restore
+2017-08-16T19:22:44.959-0500    finished restoring devgaido.users (1 document)
+2017-08-16T19:22:44.959-0500    done
+```
 5. Validate that the application is still running
 
 
