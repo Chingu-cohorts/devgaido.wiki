@@ -23,7 +23,7 @@ Due to the low user volume of devGaido and its small database size the standard 
 
 ## Test #1 
 
-### Goal: Validate that the hot backup can be taken while the applications is active and that the database can be restored with no loss of data or integrity.
+Validate that the hot backup can be taken while the applications is active and that the database can be restored with no loss of data or integrity.
 
 ### Test Steps
 
