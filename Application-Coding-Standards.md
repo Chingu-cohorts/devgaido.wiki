@@ -30,3 +30,14 @@ When comments are required they take the following forms:
  */
 const getExpectedAttributes = () => pathAttributes;
 ```
+- Inline code comments document groups of statements whose purpose or implementation may not be intuitively obvious to the maintainer. For example,
+```
+  } else if (!retryInProgress) {
+    // Display the failed lessons and then retry screenshot generation using a
+    // longer rendering delay interval
+    if (errors.length > 0) {
+      retryInProgress = true;
+      . . .
+      generateShots(retryLessonIds, LONG_RENDER_DELAY);
+      . . .
+```
