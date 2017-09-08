@@ -21,3 +21,12 @@ When comments are required they take the following forms:
  * implement model layer functionality for the application.
  */
 ```
+- Function comments at the start of function definitions typically define the purpose of the function, the algorithm it uses, and its input parameters and return value. Function comments must follow JSDoc conventions. If a function requires this level of documentation, due to their nature the purpose and algorithm will almost always be present. However, the parameter and return documentation are only specified if absolutely necessary. For example,
+```
+/**
+ * Retrieve the array of attribute names and types.
+ *
+ * @returns {String[]} pathAttributes - Array of expected attribute names and types
+ */
+const getExpectedAttributes = () => pathAttributes;
+```
